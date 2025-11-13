@@ -1,0 +1,7 @@
+transformers>=4.40.0
+torch>=2.0.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+ibm-watson>=7.0.0
+ibm-cloud-sdk-core>=3.16.0
+regex>=2023.10.3
